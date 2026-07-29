@@ -1,7 +1,7 @@
 # Hi, I'm Dawood Ahmad 👋
 
 ### Backend Developer & AI Engineer
-Backend Developer and AI Engineer with 3+ years of experience specializing in Django & FastAPI systems, Retrieval-Augmented Generation (RAG), and LLM integrations. I build robust backend architectures, custom SaaS dashboards, and production-ready machine learning solutions.
+Backend Developer and AI Engineer with 4+ years of experience specializing in Django & FastAPI systems, Retrieval-Augmented Generation (RAG), and LLM integrations. I build robust backend architectures, custom SaaS dashboards, and production-ready machine learning solutions.
 
 ---
 
